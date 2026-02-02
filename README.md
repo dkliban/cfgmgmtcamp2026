@@ -98,11 +98,17 @@ domain = "default"
 **Required:**
 - Python 3.10 or higher
 - Pulp Python client libraries
-- **Pulp system with domains enabled**
 
 **Installation:**
+
+For Pulp systems **with domains enabled**:
 ```bash
 pip install crc-pulpcore-client crc-pulp-rpm-client
+```
+
+For Pulp systems **without domains**:
+```bash
+pip install pulpcore-client pulp-rpm-client
 ```
 
 **Configuration:**
@@ -110,7 +116,7 @@ The Python scripts read configuration from the same Pulp CLI config file: `~/.co
 
 The scripts support both username/password authentication and certificate-based authentication.
 
-**Note:** The Python scripts require a Pulp system with domains enabled and will use the domain specified in the configuration file.
+**Note:** The Python scripts are designed for Pulp systems with domains enabled and will use the domain specified in the configuration file. If your Pulp system does not have domains enabled, use the standard client packages and remove domain-related parameters from the scripts.
 
 ## Workflow Examples
 
